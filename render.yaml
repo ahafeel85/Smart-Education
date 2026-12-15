@@ -1,11 +1,11 @@
 services:
   - type: web
     name: edumind-ai-plus-api
-    runtime: python
+    runtime: docker
     rootDir: backend
     plan: free
-    buildCommand: apt-get update && apt-get install -y tesseract-ocr && pip install -r requirements.txt
-    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     healthCheckPath: /health
     envVars:
       - key: APP_ENV
