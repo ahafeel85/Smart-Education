@@ -1,0 +1,35 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="590" height="166" viewBox="0 0 590 166" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Weekly data series">
+<g id="Vector">
+<path d="M0 20H590Z" fill="black"/>
+<path d="M0 20H590" stroke="#E6EAF2"/>
+</g>
+<g id="Vector_2">
+<path d="M0 60H590Z" fill="black"/>
+<path d="M0 60H590" stroke="#E6EAF2"/>
+</g>
+<g id="Vector_3">
+<path d="M0 100H590Z" fill="black"/>
+<path d="M0 100H590" stroke="#E6EAF2"/>
+</g>
+<g id="Vector_4">
+<path d="M0 140H590Z" fill="black"/>
+<path d="M0 140H590" stroke="#E6EAF2"/>
+</g>
+<path id="Vector_5" d="M12 99.29L106.333 83.57L200.667 77.02L295 87.5L389.333 58.68L483.667 53.44L578 44.27V153H12V99.29Z" fill="url(#paint0_linear_0_4)"/>
+<path id="Vector_6" d="M12 99.29L106.333 83.57L200.667 77.02L295 87.5L389.333 58.68L483.667 53.44L578 44.27" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#5B5FEF"/>
+<path id="Vector_7" d="M12 103.29C14.2091 103.29 16 101.499 16 99.29C16 97.0809 14.2091 95.29 12 95.29C9.79086 95.29 8 97.0809 8 99.29C8 101.499 9.79086 103.29 12 103.29Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_8" d="M106.333 87.57C108.542 87.57 110.333 85.7791 110.333 83.57C110.333 81.3609 108.542 79.57 106.333 79.57C104.124 79.57 102.333 81.3609 102.333 83.57C102.333 85.7791 104.124 87.57 106.333 87.57Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_9" d="M200.667 81.02C202.876 81.02 204.667 79.2291 204.667 77.02C204.667 74.8109 202.876 73.02 200.667 73.02C198.458 73.02 196.667 74.8109 196.667 77.02C196.667 79.2291 198.458 81.02 200.667 81.02Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_10" d="M295 91.5C297.209 91.5 299 89.7091 299 87.5C299 85.2909 297.209 83.5 295 83.5C292.791 83.5 291 85.2909 291 87.5C291 89.7091 292.791 91.5 295 91.5Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_11" d="M389.333 62.68C391.542 62.68 393.333 60.8891 393.333 58.68C393.333 56.4709 391.542 54.68 389.333 54.68C387.124 54.68 385.333 56.4709 385.333 58.68C385.333 60.8891 387.124 62.68 389.333 62.68Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_12" d="M483.667 57.44C485.876 57.44 487.667 55.6491 487.667 53.44C487.667 51.2309 485.876 49.44 483.667 49.44C481.458 49.44 479.667 51.2309 479.667 53.44C479.667 55.6491 481.458 57.44 483.667 57.44Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+<path id="Vector_13" d="M578 48.27C580.209 48.27 582 46.4791 582 44.27C582 42.0609 580.209 40.27 578 40.27C575.791 40.27 574 42.0609 574 44.27C574 46.4791 575.791 48.27 578 48.27Z" fill="white" stroke-width="2" stroke="#5B5FEF"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="12" y1="44.27" x2="12" y2="153" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7775FF" stop-opacity="0.22"/>
+<stop offset="1" stop-color="#7775FF" stop-opacity="0.02"/>
+</linearGradient>
+</defs>
+</svg>
